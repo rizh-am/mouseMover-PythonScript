@@ -1,4 +1,4 @@
-# Mouse Mover Python Script (macOs only)
+# Mouse Mover Python Script (macOS only)
 
 ### Stay active even when you are away
 
