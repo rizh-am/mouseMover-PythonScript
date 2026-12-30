@@ -1,4 +1,4 @@
-# Mouse Mover Python Script (macOS only)
+# Mouse Mover Python Script (macOS and Windows)
 
 ### Stay active even when you are away
 
@@ -18,7 +18,7 @@ But no promises.
 
 **Heads up:** I made this for my own machine. If you want to use it on a work device, check your workplace rules first.
 
-## Steps
+## Mac Steps
 
 1. Install Python. Homebrew is the easiest, but you can install it however you want.
 2. Either download the repo, or copy `script.py` into VS Code and save it.
@@ -50,6 +50,23 @@ But no promises.
 
 You can now run the mouse mover by opening the `.command` file.
 
+## Windows Steps
+
+## Windows steps
+
+1. Install uv by pasting this into PowerShell. It handles Python and pynput for you, so no venv needed.
+
+   ```powershell
+   powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+   ```
+
+2. Download the repo and put the folder somewhere permanent. Keep `start.bat` and `script.py` together.
+3. Double-click `start.bat`. The first run needs internet and might take a bit.
+4. It should move your mouse. Press any key to stop it.
+5. For a desktop icon, right-click `start.bat` and choose `Send to > Desktop (create shortcut)`. On Windows 11, it's under `Show more options`.
+
+If you move the folder later, make the shortcut again.
+
 ## Notes
 
 - I run Caffeine, so my device is awake all the time. If you don't, your Mac might go nighty night before Teams even marks you as away. The mouse movement might keep it awake on its own, but I haven't tested that yet. Will update once I do.
@@ -60,6 +77,14 @@ You can now run the mouse mover by opening the `.command` file.
 
 ## Device Info
 
+**macOS**
+
 - MacBook Air M2
 - macOS Golden Gate 27.0.1
 - Python 3.15.2
+
+**Windows**
+
+- Windows 11 Pro
+- Python 3.15.3
+- uv 0.14.0
