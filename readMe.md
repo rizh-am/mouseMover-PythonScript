@@ -42,20 +42,19 @@ But no promises.
    powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
    ```
 
-2. Download the repo and put the folder somewhere permanent. Keep `start.bat` and `script.py` together.
-3. Double-click `start.bat`. The first run needs internet and might take a bit.
+2. Download the repo and put the folder somewhere permanent. Keep `mouseMover.bat` and `script.py` together.
+3. Double-click `mouseMover.bat`. The first run needs internet and might take a bit.
 4. It should move your mouse. Press any key to stop it.
-5. For a desktop icon, right-click `start.bat` and choose `Send to > Desktop (create shortcut)`. On Windows 11, it's under `Show more options`.
+5. For a desktop icon, right-click `mouseMover.bat` and choose `Send to > Desktop (create shortcut)`. On Windows 11, it's under `Show more options`.
 
 If you move the folder later, make the shortcut again.
 
 ## Notes
 
 - I run Caffeine, so my device is awake all the time. If you don't, your Mac might go nighty night before Teams even marks you as away. The mouse movement might keep it awake on its own, but I haven't tested that yet. Will update once I do.
-- venv is a virtual environment for Python. Please google it for more info.
 - pynput is a third-party library that lets Python control the mouse and keyboard.
 - Whatever key you press to stop the program gets typed. Please check where it landed.
-- If you are using older macOS versions, you will need to enable `Privacy & Security > Accessibility` for VS Code and Terminal. `Device and Data Control` won't be there.
+- If you are using older macOS versions, you will need to enable `Privacy & Security > Accessibility` for Terminal. `Device and Data Control` won't be there.
 
 ## Device Info
 
