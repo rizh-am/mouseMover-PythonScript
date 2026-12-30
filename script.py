@@ -19,7 +19,10 @@ def mouse_mover():
     x = random.randint(-50, 50)
     y = random.randint(-50, 50)
     mouse.move(x, y)
+    # Included scroll, because in Windows, pynput mouse.move() only works as a set-cursor-position, and does not send actual input that Teams requires.
+    mouse.scroll(1, 0)  # Used 1 as the smallest whole number to scroll sideways.
     stop_requested.wait(WAIT_TIME)
+    mouse.scroll(-1, 0)
     mouse.move(-x, -y)
 
 
