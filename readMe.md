@@ -26,13 +26,13 @@ But no promises.
    curl -LsSf https://astral.sh/uv/install.sh | sh
    ```
 
-2. Download the repo and put the folder somewhere permanent. Keep `mouseMover.command` and `script.py` together.
+2. Download the repo and put the folder somewhere permanent. Keep `mouseMover.command`, `script.py` and `mouseMoverLogo.ico` together.
 3. In Terminal, type `chmod +x ` (with a space at the end), drag `mouseMover.command` into the window, and press Enter. You only do this once.
 4. Double-click `mouseMover.command`. The first run needs internet and might take a bit.
 5. If macOS blocks the file, go to `System Settings > Privacy & Security`, scroll down, and click `Open Anyway`.
 6. If it asks for permissions, enable `Input Monitoring` and `Device and Data Control` for Terminal, then quit Terminal and try again.
 7. It should move your mouse. Press any key to stop it.
-8. For a desktop icon, right-click `mouseMover.command`, choose `Make Alias`, and drag the alias to your desktop.
+8. The logo gets added to `mouseMover.command` the first time you run it. For a desktop icon, right-click the file, choose `Make Alias`, and drag the alias to your desktop.
 
 ## Windows steps
 
@@ -42,12 +42,12 @@ But no promises.
    powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
    ```
 
-2. Download the repo and put the folder somewhere permanent. Keep `mouseMover.bat` and `script.py` together.
+2. Download the repo and put the folder somewhere permanent. Keep `mouseMover.bat`, `script.py` and `mouseMoverLogo.ico` together.
 3. Double-click `mouseMover.bat`. The first run needs internet and might take a bit.
 4. It should move your mouse. Press any key to stop it.
-5. For a desktop icon, right-click `mouseMover.bat` and choose `Send to > Desktop (create shortcut)`. On Windows 11, it's under `Show more options`.
+5. The first run also puts a `Mouse Mover` shortcut on your desktop. Use that from now on.
 
-If you move the folder later, make the shortcut again.
+If you move the folder later, run `mouseMover.bat` from its new location once to fix the shortcut.
 
 ## Notes
 
@@ -69,3 +69,9 @@ If you move the folder later, make the shortcut again.
 - Windows 11 Pro
 - Python 3.15.3
 - uv 0.14.0
+
+<hr>
+
+Mouse Mover
+
+<img src="mouseMoverLogo.ico" alt="Mouse Mover logo" width="200">
