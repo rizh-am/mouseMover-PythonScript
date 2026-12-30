@@ -55,6 +55,7 @@ If you move the folder later, run `mouseMover.bat` from its new location once to
 - pynput is a third-party library that lets Python control the mouse and keyboard.
 - Whatever key you press to stop the program gets typed. Please check where it landed.
 - If you are using older macOS versions, you will need to enable `Privacy & Security > Accessibility` for Terminal. `Device and Data Control` won't be there.
+- Linux isn't tested. On WSL, use the Windows steps, because WSL can't control the Windows mouse.
 
 ## Device Info
 
